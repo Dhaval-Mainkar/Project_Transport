@@ -1,7 +1,7 @@
 from pyspark import pipelines as dp
 import pyspark.sql.functions as F
 
-s3 = "s3://goodcabs-project-dm-01/data-store/trips"
+s3 = "S3 path"
 
 @dp.table( 
     name="transportation.bronze.trips",
