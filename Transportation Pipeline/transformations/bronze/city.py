@@ -1,7 +1,7 @@
 from pyspark import pipelines as dp
 from pyspark.sql.functions import *
 
-s3 = "s3://goodcabs-project-dm-01/data-store/city"
+s3 = "S3 path"
 
 @dp.materialized_view( #normal view runs the code for the dataframe again and again when u access it but materialized_view stores the data for a longer duration unless it is altered and doesnot need to run the code everytime
     name="transportation.bronze.city",
